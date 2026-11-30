@@ -88,6 +88,8 @@ Design original, inspiré de l'esprit du kit Elementor « Kenneli » choisi par 
 
 ## Déploiement
 
+**Publication automatique autorisée** : une fois une modification terminée et le build réussi (`python3 scripts/build.py`), commiter et pousser directement sur `main` (`git push origin HEAD:main`), sans passer par une pull request ni redemander l'accord. Le push publie le site : vérifier ensuite que le workflow « Déploiement GitHub Pages » est passé (`gh api repos/FlogFr/www-emrire/actions/runs?branch=main&per_page=1`). Ne jamais pousser un build qui échoue.
+
 GitHub Actions (`.github/workflows/deploy.yml`) construit `_site/` et le publie sur GitHub Pages à chaque push sur `main`. Côté GitHub : Settings → Pages → Source « GitHub Actions », puis domaine personnalisé `emrire.fr` (pas de fichier CNAME : avec un déploiement par Actions, le domaine se règle dans les Settings).
 
 Zone DNS gérée chez **OVH** (ns106/dns106.ovh.net). Cible : `@` en A 185.199.108.153 / .109.153 / .110.153 / .111.153 et AAAA 2606:50c0:8000::153 à 8003::153, `www` en CNAME `flogfr.github.io.` (point final obligatoire chez OVH), TXT `_github-pages-challenge-FlogFr` pour vérifier le domaine. Garder les MX et le SPF OVH (e-mails). L'ancienne redirection OVH (A 213.186.33.5 + TXT `1|www.emrire.fr`) doit être supprimée. Après la mise en ligne : déclarer le site et `https://emrire.fr/sitemap.xml` dans Google Search Console, et créer une fiche Google Business Profile (essentiel pour le SEO local).
