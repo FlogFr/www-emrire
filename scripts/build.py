@@ -54,6 +54,7 @@ NAV = [
     ("communication-animale", "/communication-animale/", "Communication animale"),
     ("kinesiologie-animale", "/kinesiologie-animale/", "Kinésiologie animale"),
     ("infos-tarifs", "/infos-tarifs/", "Infos & Tarifs"),
+    ("avis", "/avis/", "Avis"),
     ("contact", "/contact/", "Contact"),
 ]
 

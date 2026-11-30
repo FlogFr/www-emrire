@@ -57,7 +57,7 @@ Design original, inspiré de l'esprit du kit Elementor « Kenneli » choisi par 
 
 - Couleurs tirées du logo, en variables CSS dans `:root` : vert `--green-700` #1C563B, crème `--cream-100` #FAF0E6, or `--gold-400` #E2C76B, sauge `--sage-*`.
 - Polices : Fredoka (titres) et Nunito (texte), dans `src/assets/fonts/` (licence OFL).
-- Composants : `.hero`, `.page-hero`, `.section(--sage|--cream|--green|--tight)`, `.section-head`, `.eyebrow`, `.cards`/`.card`, `.feature`, `.split`, `.checklist`, `.steps`, `.gallery` (`.wide`/`.tall`), `.cta-band`, `.faq`, `.pricing`/`.price-card`, `.contact-card`, `.notice`. Réutiliser ces classes plutôt que d'en créer de nouvelles.
+- Composants : `.hero`, `.page-hero`, `.section(--sage|--cream|--green|--tight)`, `.section-head`, `.eyebrow`, `.cards`/`.card`, `.feature`, `.split`, `.checklist`, `.steps`, `.gallery` (`.wide`/`.tall`), `.cta-band`, `.faq`, `.pricing`/`.price-card`, `.contact-card`, `.notice`, `.testimonials` (`--wall` : colonnes façon masonry) / `.testimonial` (`--featured` : avis seul mis en avant). Réutiliser ces classes plutôt que d'en créer de nouvelles.
 
 ## Contenu
 
@@ -72,12 +72,19 @@ Design original, inspiré de l'esprit du kit Elementor « Kenneli » choisi par 
 - Communication : de 30 à 50 € selon la durée et le nombre de questions/messages ; à distance (à partir d'une photo récente) ou en présentiel à domicile ; compte-rendu sous forme d'enregistrement vocal.
 - Formation d'un an (communication + kinésiologie animale) à l'aube de ses 30 ans, spécialisation animaux sauvages.
 
+### Avis clients (fournis en novembre 2026)
+
+- 8 avis, tous 5/5 (Anne, Mélodie, Martine, Célia, Laetitia, Margot, Kévin, Clara), tous sur `/avis/` ; extraits : accueil (Anne, Margot, Kévin), communication animale (Mélodie), kinésiologie animale (Clara).
+- Les reproduire fidèlement, au vouvoiement de leurs auteurs : ne corriger que les fautes de frappe. Prénom seul. Marquage : `<figure class="testimonial">` avec `.testimonial__rating` (texte `sr-only` « Note : 5 sur 5 »), `<blockquote>` et `<figcaption>` (initiale en `aria-hidden`). Mettre à jour le compteur « 8 avis » de `/avis/` en cas d'ajout.
+- **Pas de JSON-LD `Review` / `AggregateRating`** : Google ignore les avis qu'une entreprise publie sur elle-même (pas d'étoiles dans les résultats). Les étoiles viendront des avis de la fiche Google Business Profile.
+- Code de la consommation (avis en ligne) : garder la note « À propos de ces avis » près des avis et la rubrique « Avis clients » des mentions légales (contrôle, contrepartie, retrait sur demande).
+
 ### À compléter ou faire valider par la cliente
 
 - Nom de l'école de formation (facultatif). La cliente a fait retirer la question « Pourquoi Ém. Rire ? » et le bloc « Règlement & annulation » (à défaut : « me consulter »).
 - Barème des frais de déplacement au-delà de 30 km.
 - Mentions légales : statut juridique, adresse complète, SIRET.
-- Pas encore de témoignages : en ajouter quand la cliente en a (avec accord des propriétaires).
+- Avis : date de chaque avis (mois/année) à afficher, puis classer du plus récent au plus ancien (repère `tbd` sur `/avis/`) ; confirmer l'accord des auteurs, l'absence de contrepartie et la provenance des avis (Google, message…).
 
 ## Déploiement
 
