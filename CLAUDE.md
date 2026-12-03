@@ -67,15 +67,16 @@ Design original, inspiré de l'esprit du kit Elementor « Kenneli » choisi par 
 ### Infos fournies par la cliente (novembre 2026)
 
 - Contact : Julie Le Jeune, 44000 Nantes, em.rire.kinesiologie@gmail.com, 06 85 44 88 01.
+- Mentions légales (décembre 2026) : micro-entreprise, nom commercial Ém. Rire, siège 2 rue Bonnamen, 44000 Nantes, SIRET 932 326 838 00012. L'adresse complète n'apparaît que dans les mentions légales (pas dans le JSON-LD : activité à domicile chez les clients).
 - Zone : basée à Nantes, déplacements principalement en 44, 85, 49 ; tournées régulières dans le Finistère (29).
 - Kinésiologie : 65 € la séance + frais de déplacement au-delà de 30 km autour de Nantes ; 1h30 en moyenne (prévoir 1h30 à 2h) ; à domicile ; animaux domestiques ou sauvages, y compris non manipulables et agressifs.
 - Communication : de 30 à 50 € selon la durée et le nombre de questions/messages ; à distance (à partir d'une photo récente) ou en présentiel à domicile ; compte-rendu sous forme d'enregistrement vocal.
 - Formation d'un an (communication + kinésiologie animale) à l'aube de ses 30 ans, spécialisation animaux sauvages.
 
-### Avis clients (fournis en novembre 2026)
+### Avis clients (liste validée par la cliente, décembre 2026)
 
-- 8 avis, tous 5/5 (Anne, Mélodie, Martine, Célia, Laetitia, Margot, Kévin, Clara), tous sur `/avis/` ; extraits : accueil (Anne, Margot, Kévin), communication animale (Mélodie), kinésiologie animale (Clara).
-- Les reproduire fidèlement, au vouvoiement de leurs auteurs : ne corriger que les fautes de frappe. Prénom seul. Marquage : `<figure class="testimonial">` avec `.testimonial__rating` (texte `sr-only` « Note : 5 sur 5 »), `<blockquote>` et `<figcaption>` (initiale en `aria-hidden`). Mettre à jour le compteur « 8 avis » de `/avis/` en cas d'ajout.
+- 8 avis, tous 5/5, datés, tous sur `/avis/` du plus récent au plus ancien : Anne (nov. 2026), Mélodie (juin 2026), Martine (mai 2026), Niss (avr. 2026), Valentine (févr. 2026), Célia (janv. 2026), Laetitia (janv. 2026), Margot (nov. 2025). Extraits : accueil (Anne, Martine, Margot), communication animale (Mélodie), kinésiologie animale (Valentine). Les avis de Kévin et Clara (première liste de novembre) ont été retirés : absents de la liste validée.
+- Les reproduire fidèlement, au vouvoiement de leurs auteurs : ne corriger que les fautes de frappe. Prénom seul. Marquage : `<figure class="testimonial">` avec `.testimonial__rating` (texte `sr-only` « Note : 5 sur 5 »), `<blockquote>` et `<figcaption>` : `<span class="testimonial__avatar" aria-hidden="true">A</span><span>Anne <time class="testimonial__date" datetime="2026-11">novembre 2026</time></span>`. Un nouvel avis se place en tête de `/avis/` (ordre chronologique inverse, annoncé dans la note « À propos de ces avis »). Mettre à jour le compteur « 8 avis » de `/avis/` en cas d'ajout.
 - **Pas de JSON-LD `Review` / `AggregateRating`** : Google ignore les avis qu'une entreprise publie sur elle-même (pas d'étoiles dans les résultats). Les étoiles viendront des avis de la fiche Google Business Profile.
 - Code de la consommation (avis en ligne) : garder la note « À propos de ces avis » près des avis et la rubrique « Avis clients » des mentions légales (contrôle, contrepartie, retrait sur demande).
 
@@ -83,8 +84,7 @@ Design original, inspiré de l'esprit du kit Elementor « Kenneli » choisi par 
 
 - Nom de l'école de formation (facultatif). La cliente a fait retirer la question « Pourquoi Ém. Rire ? » et le bloc « Règlement & annulation » (à défaut : « me consulter »).
 - Barème des frais de déplacement au-delà de 30 km.
-- Mentions légales : statut juridique, adresse complète, SIRET.
-- Avis : date de chaque avis (mois/année) à afficher, puis classer du plus récent au plus ancien (repère `tbd` sur `/avis/`) ; confirmer l'accord des auteurs, l'absence de contrepartie et la provenance des avis (Google, message…).
+- Médiateur de la consommation (obligatoire pour une pro qui vend à des particuliers) : nom et site à ajouter aux mentions légales quand la cliente aura adhéré.
 
 ## Déploiement
 
